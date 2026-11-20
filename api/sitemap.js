@@ -9,7 +9,7 @@
  * Set API_URL (or VITE_API_URL) only if the API is ever split out again.
  */
 
-const SITE_URL = (process.env.SITE_URL || "https://appealingapparels.vercel.app").replace(/\/$/, "");
+const SITE_URL = (process.env.SITE_URL || "https://www.appealingapparels.com").replace(/\/$/, "");
 const configuredApiUrl = (process.env.API_URL || process.env.VITE_API_URL || "").replace(/\/$/, "");
 
 // Pages that exist regardless of the product catalogue.

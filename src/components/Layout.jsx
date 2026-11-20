@@ -5,6 +5,7 @@ import Header from "./Header.jsx";
 import Footer from "./Footer.jsx";
 import WhatsAppButton from "./WhatsAppButton.jsx";
 import useScrollHidden from "../hooks/useScrollHidden";
+import useSeoTags from "../hooks/useSeoTags";
 import styles from "./Layout.module.css";
 
 /**
@@ -40,6 +41,7 @@ function TopBar({ isHome }) {
  * landmark, so the layout only owns the persistent chrome.
  */
 export default function Layout() {
+  useSeoTags();
   const { pathname } = useLocation();
   const isHome = pathname === "/home";
 

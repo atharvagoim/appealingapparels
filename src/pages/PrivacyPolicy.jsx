@@ -10,7 +10,7 @@ export default function PrivacyPolicy() {
     >
       <p>
         This policy explains what personal information Appealing Apparels
-        ("we", "us", "our") collects when you use appealingapparels.vercel.app
+        ("we", "us", "our") collects when you use www.appealingapparels.com
         (the "Site"), why we collect it, and the choices you have. By using
         the Site or placing an order, you agree to this policy.
       </p>

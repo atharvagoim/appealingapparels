@@ -9,7 +9,7 @@ export default function TermsOfService() {
       description="The terms and conditions that apply when you use Appealing Apparels and place an order with us."
     >
       <p>
-        These terms govern your use of appealingapparels.vercel.app (the
+        These terms govern your use of www.appealingapparels.com (the
         "Site") and any order you place through it. By using the Site, you
         agree to them.
       </p>

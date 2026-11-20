@@ -5,4 +5,4 @@ Allow: /
 # login gate would just show crawlers an empty shell anyway.
 Disallow: /admin
 
-Sitemap: https://appealingapparels.vercel.app/sitemap.xml
+Sitemap: https://www.appealingapparels.com/sitemap.xml
